@@ -4,7 +4,7 @@
 
 **The secure REST API behind WedPlan: JWT-verified, role-based, with atomic bookings and Stripe subscription payments.**
 
-[**Live API**](https://wedplan-server-woad.vercel.app/) · [**Live Site**](https://wedplan-client-seven-eosin.vercel.app/) · [Client Repository](https://github.com/your-username/wedplan-client)
+[**Live API**](https://wedplan-server-woad.vercel.app/) · [**Live Site**](https://wedplan-client-seven-eosin.vercel.app/) · [**Client Repository**](https://github.com/AtefEzaz/wedplan-client)
 
 </div>
 
@@ -21,8 +21,8 @@ This is the **Express.js backend** for [WedPlan](https://wedplan-client-seven-eo
 | Live API          | https://wedplan-server-woad.vercel.app/           |
 | Health check      | https://wedplan-server-woad.vercel.app/api/health |
 | Live website      | https://wedplan-client-seven-eosin.vercel.app/    |
-| Client repository | https://github.com/your-username/wedplan-client   |
-| Server repository | https://github.com/your-username/wedplan-server   |
+| Client repository | https://github.com/AtefEzaz/wedplan-client        |
+| Server repository | https://github.com/AtefEzaz/wedplan-server        |
 
 ## Important features
 
@@ -88,7 +88,7 @@ scripts/seed.js           creates the admin account and demo data
 - Node.js 20 or newer
 - A MongoDB Atlas database (the same one the client uses)
 - A Stripe account in **test mode**
-- The [WedPlan client](https://github.com/your-username/wedplan-client) running locally
+- The [WedPlan client](https://github.com/AtefEzaz/wedplan-client) running locally
 
 ### Installation
 
